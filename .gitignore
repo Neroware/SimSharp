@@ -146,7 +146,6 @@ sql/
 ClientBin/
 [Ss]tyle[Cc]op.*
 ~$*
-*~
 *.dbmdl
 *.[Pp]ublish.xml
 *.pfx
@@ -183,7 +182,6 @@ $RECYCLE.BIN/
 # Mac crap
 .DS_Store
 
-
 #############
 ## Python
 #############
@@ -215,3 +213,10 @@ pip-log.txt
 #Mr Developer
 .mr.developer.cfg
 *.nupkg
+
+#################
+## Unity
+#################
+
+# Unity meta files
+*.meta
